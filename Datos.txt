@@ -1,2 +1,3 @@
 Nombre: Carolina Alejandra Salinas Suarez
 Age: 25 years
+Especialidad: Ing. Redes Digitales
